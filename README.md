@@ -1,3 +1,5 @@
+> Part of [**app-pixels.com**](https://www.app-pixels.com) — browse + flash this app at [`/apps/klicker`](https://www.app-pixels.com/apps/klicker).
+
 # klicker
 
 **Klicker** · v1.0.0

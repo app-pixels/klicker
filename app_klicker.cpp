@@ -73,7 +73,7 @@ static void draw() {
     canvas->flush();
 }
 
-void app_klicker_setup(Arduino_SH8601 *gfx) {
+void app_klicker_setup(Arduino_OLED *gfx) {
     (void)gfx;
     canvas    = g_canvas;
     s_count   = 0;
